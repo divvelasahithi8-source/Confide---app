@@ -1,0 +1,6 @@
+{
+  "name": "Confide",
+  "description": "Matrimonial matching & Café app with real audio, video, and chat sessions with coaches, astrologers, and listeners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
